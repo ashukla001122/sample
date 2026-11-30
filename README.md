@@ -175,3 +175,20 @@ IAMS Dog and cat nutrition
 
 The diversity of Mars Petcare's products creates different requirements for ingredients, formulations, packaging, production, inventory management and demand planning. This requires coordination across supply chain activities to ensure product availability and meet varying customer demand.
 
+
+
+
+References
+
+[1] Mars, Incorporated. Mars Petcare. https://www.mars.com/en-in/our-brands/petcare
+
+[2] Mars, Incorporated. All About Mars. https://www.mars.com/about
+
+[3] Mars, Incorporated. Our History. https://www.mars.com/about/history
+
+[4] Mars, Incorporated. The Five Principles. https://www.mars.com/about/the-five-principles
+
+[5] Mars, Incorporated. Our Brands. https://www.mars.com/our-brands
+
+Accessed: 30 November 2026.
+
