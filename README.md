@@ -231,3 +231,12 @@ The Waltham Centre for Pet Nutrition was established in the UK to advance resear
 Pet food manufacturing began in Wodonga, Australia, expanding Mars' production capabilities and strengthening its international Petcare operations.
 5. Kal Kan Acquisition (1968)
 Mars acquired Kal Kan Foods in Los Angeles, California, expanding its presence in the US pet food market.
+
+
+
+
+
+
+2.1 Business Areas
+Mars Petcare operates across three major areas: pet nutrition and therapeutic health products, veterinary healthcare, and science, diagnostics, innovation and technology. These areas combine nutritional products, veterinary services, scientific research and technological capabilities to support pets' health and wellbeing. ￼
+Keep your existing three-branch flowchart here. It communicates the business areas much more effectively than a long paragraph.
