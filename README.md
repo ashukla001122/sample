@@ -240,3 +240,22 @@ Mars acquired Kal Kan Foods in Los Angeles, California, expanding its presence i
 2.1 Business Areas
 Mars Petcare operates across three major areas: pet nutrition and therapeutic health products, veterinary healthcare, and science, diagnostics, innovation and technology. These areas combine nutritional products, veterinary services, scientific research and technological capabilities to support pets' health and wellbeing. ￼
 Keep your existing three-branch flowchart here. It communicates the business areas much more effectively than a long paragraph.
+
+
+
+
+
+
+
+2.1 Business Areas
+Mars Petcare operates across pet nutrition and therapeutic health products, veterinary healthcare, and science, diagnostics, innovation and technology. Its global operations involve approximately 100,000 Petcare Associates across more than 130 countries, working to improve the health and wellbeing of pets through nutrition, veterinary care and scientific advancement. [1]
+2.2 Pet Nutrition & Health
+Mars Petcare provides pet food, treats, care products and specialized nutritional solutions designed to meet the individual needs of pets. Its portfolio includes science-backed nutrition and therapeutic health products, with brands such as PEDIGREE, WHISKAS, SHEBA, IAMS and ROYAL CANIN serving pet owners worldwide. [1]
+ Health
+Mars Petcare provides pet food, treats, care products and specialized nutritional solutions designed to meet the individual needs of pets. Its portfolio includes science-backed nutrition and therapeutic health products, with brands such as PEDIGREE, WHISKAS, SHEBA, IAMS and ROYAL CANIN serving pet owners worldwide. [1]
+2.3 Veterinary Healthcare
+Mars Veterinary Health provides preventive, general, specialty and emergency veterinary care through a global network of healthcare businesses. Its operations include approximately 3,000 veterinary clinics, providing care to more than 35 million pets annually, supported by around 70,000 Veterinary Health Associates. [1]
+2.4 Science, Diagnostics & Innovation
+Mars Petcare advances pet health through scientific research, diagnostics and technology. The Waltham Petcare Science Institute has been advancing research in pet nutrition and health for more than 60 years, while its diagnostics business, Antech, provides diagnostic services through in-house testing, reference laboratories and at-home offerings, including Wisdom Panel. [1]
+
+
