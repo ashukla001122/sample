@@ -203,3 +203,16 @@ Mars operates across three broad business segments: Petcare, Snacking, and Food 
 
 
 Mars operates through three major business segments: Petcare, Snacking, and Food & Nutrition. Its Petcare business focuses on pet nutrition, health, and veterinary services, while Snacking includes well-known confectionery and snack brands. Food & Nutrition offers products that support convenient and nutritious meals for consumers. Together, these segments represent Mars’ diverse portfolio of products and services serving people and pets across global markets. [2][5]
+
+
+
+
+Mars entered the pet food business through the acquisition of Chappel Brothers Ltd., the manufacturer of CHAPPIE canned dog food.
+3. Waltham Research Centre (1965)
+The Waltham Centre for Pet Nutrition was established in the UK to advance research into the nutritional needs, health, and wellbeing of pets.
+4. Manufacturing Expansion (1967)
+Pet food manufacturing began in Wodonga, Australia, expanding Mars' production capabilities and strengthening its international Petcare operations.
+5. Kal Kan Acquisition (1968)
+Mars acquired Kal Kan Foods in Los Angeles, California, expanding its presence in the US pet food market.
+6. Royal Canin Acquisition (2002)
+Mars expanded its Petcare portfolio through the acquisition of Royal Canin, a French pet food company specializing in tailored nutrition for cats and dogs.
