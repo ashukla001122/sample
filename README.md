@@ -216,3 +216,18 @@ Pet food manufacturing began in Wodonga, Australia, expanding Mars' production c
 Mars acquired Kal Kan Foods in Los Angeles, California, expanding its presence in the US pet food market.
 6. Royal Canin Acquisition (2002)
 Mars expanded its Petcare portfolio through the acquisition of Royal Canin, a French pet food company specializing in tailored nutrition for cats and dogs.
+
+
+
+
+
+1. Foundation of Mars (1911)
+Frank C. Mars began making and selling butter cream candy from his kitchen in Tacoma, Washington, marking the beginning of the Mars business.
+2. Entry into Petcare (1935)
+Mars entered the pet food business through the acquisition of Chappel Brothers Ltd., the manufacturer of CHAPPIE canned dog food.
+3. Waltham Research Centre (1965)
+The Waltham Centre for Pet Nutrition was established in the UK to advance research into the nutritional needs, health, and wellbeing of pets.
+4. Manufacturing Expansion (1967)
+Pet food manufacturing began in Wodonga, Australia, expanding Mars' production capabilities and strengthening its international Petcare operations.
+5. Kal Kan Acquisition (1968)
+Mars acquired Kal Kan Foods in Los Angeles, California, expanding its presence in the US pet food market.
