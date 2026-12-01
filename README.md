@@ -192,3 +192,9 @@ References
 
 Accessed: 30 November 2026.
 
+
+
+
+1.2 Business Portfolio
+
+Mars operates across three broad business segments: Petcare, Snacking, and Food & Nutrition. These segments encompass a diverse portfolio of consumer products and pet-related businesses, serving different customer needs across global markets. Petcare focuses on pet nutrition, health, and services; Snacking includes confectionery, snacks, and related products; while Food & Nutrition offers consumer food and nutrition products. Together, these business segments reflect Mars’ diversified operations and portfolio of brands. [2][5]
