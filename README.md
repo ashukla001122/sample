@@ -281,3 +281,22 @@ CLIENT CONTEXT — MARS, INCORPORATED
 - Sustainable Supply Chain: Target a 50% reduction in full value-chain greenhouse gas emissions by 2030 and Net Zero by 2050, compared with the 2015 baseline. [6]
 - Responsible Sourcing: Improve supply-chain transparency and address deforestation risks associated with key raw materials such as cocoa, soy, and beef. [6]
 - Operational Efficiency: Improve manufacturing, renewable energy adoption, logistics, and supply-chain resilience. [6]
+
+
+
+References
+
+[1] Mars, Incorporated. All About Mars. https://www.mars.com/about
+
+[2] Mars, Incorporated. Our History. https://www.mars.com/about/history
+
+[3] Mars, Incorporated. Mars Petcare. https://www.mars.com/our-brands/petcare
+
+[4] Mars, Incorporated. Five Generations Later, Mars Continues to Build for Tomorrow. August 11, 2026. https://www.mars.com/news-and-stories/press-releases-statements/five-generations-later-mars-continues-build-for-tomorrow
+
+[5] Mars, Incorporated. 2025 Sustainability Reporting. https://www.mars.com/sustainability-plan/sustainability-reports
+
+[6] Mars, Incorporated. Climate Action Position Statement. https://www.mars.com/about/policies-and-practices/climate-action
+
+Accessed: 2 December 2026.
+
