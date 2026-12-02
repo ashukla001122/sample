@@ -259,3 +259,25 @@ Mars Veterinary Health provides preventive, general, specialty and emergency vet
 Mars Petcare advances pet health through scientific research, diagnostics and technology. The Waltham Petcare Science Institute has been advancing research in pet nutrition and health for more than 60 years, while its diagnostics business, Antech, provides diagnostic services through in-house testing, reference laboratories and at-home offerings, including Wisdom Panel. [1]
 
 
+CLIENT CONTEXT — MARS, INCORPORATED
+1. Company Facts
+- Industry: Global consumer goods business operating across Petcare, Snacking, and Food & Nutrition. [1]
+- Headquarters: McLean, Virginia, United States. [1]
+- Established: 1911 by Frank C. Mars; the company remains family-owned. [2]
+- Business Portfolio: Includes pet nutrition, veterinary healthcare, diagnostics, confectionery, snacks, and food products. [1][3]
+- Global Presence: Approximately 170,000 Associates across more than 3,600 sites worldwide. [4]
+2. Market Situation
+- Petcare Reach: Mars Petcare serves pets in more than 130 countries through approximately 100,000 Associates. [3]
+- Brand Portfolio: Includes leading pet nutrition brands such as PEDIGREE, WHISKAS, ROYAL CANIN, SHEBA, CESAR, and IAMS. [3]
+- Veterinary Network: Mars Veterinary Health operates approximately 3,000 clinics and provides care to more than 35 million pets annually. [3]
+- Integrated Services: Its Petcare operations extend beyond food products into veterinary care, diagnostics, DNA testing, and pet health technology. [3]
+3. Company Performance
+- Annual Sales: Mars reported more than $65 billion in 2025 annual sales, based on combined Mars and Kellanova net sales. [4]
+- Business Growth: The company grew its business by approximately 75% between 2015 and 2025. [5]
+- Emissions Reduction: Reduced absolute greenhouse gas emissions across its full value chain by 16.9% compared with the 2015 baseline. [5]
+- People Impact: Reached more than 885,000 people through supplier and origin programmes since 2017. [5]
+4. Key Imperatives
+- Business Growth: Continue expanding Petcare, Snacking, and Food & Nutrition through innovation and strategic investments. [4]
+- Sustainable Supply Chain: Target a 50% reduction in full value-chain greenhouse gas emissions by 2030 and Net Zero by 2050, compared with the 2015 baseline. [6]
+- Responsible Sourcing: Improve supply-chain transparency and address deforestation risks associated with key raw materials such as cocoa, soy, and beef. [6]
+- Operational Efficiency: Improve manufacturing, renewable energy adoption, logistics, and supply-chain resilience. [6]
