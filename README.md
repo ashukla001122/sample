@@ -323,3 +323,9 @@ Accessed: 2 December 2026.
 2. Growth in Specialized Pet Nutrition: Increasing demand for functional, health-specific and age-specific pet food creates an opportunity for Mars to expand products such as ROYAL CANIN's specialized nutritional range. This can help the company capture higher-value customer segments and increase revenue per customer. [1][2]
 
 
+
+4.4 Threats
+1. Rapid Expansion of Domestic Competitors: In India, Drools and its associated brands are expanding their presence across value and premium pet-food segments. This creates pressure on Mars to invest more in product innovation, distribution and marketing to protect its market share. [1]
+2. Climate-Related Raw Material Disruptions: Mars identifies changing precipitation and weather patterns as risks to the cost and availability of agricultural raw materials. This can increase procurement expenses, disrupt manufacturing schedules and affect the timely fulfilment of customer orders. [3]
+
+
