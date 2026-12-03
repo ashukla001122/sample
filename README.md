@@ -314,3 +314,7 @@ Accessed: 2 December 2026.
 2. Supply Chain and Climate Risks: Extreme weather, agricultural disruptions and transportation delays can affect the availability of essential ingredients. This may interrupt manufacturing, increase costs and delay deliveries to distributors and retailers.
 
 
+4.2 Weaknesses
+1. Sales Volume Decline Following Price Increases: Mars Petcare UK's turnover decreased from £778.65 million in 2024 to £743.13 million in 2025, a decline of approximately 4.6%. Its report attributes the fall in sales to lower volumes following price increases introduced to address inflation. This indicates that higher prices affected sales volumes, potentially limiting revenue growth. ￼
+2. Declining Profitability: The company's profit before tax fell from £90.22 million to £74.41 million, while its operating profit margin declined from 8% to 7% in 2025. This indicates that maintaining profitability remains a challenge despite price increases, potentially limiting funds available for further operational investment. ￼
+
