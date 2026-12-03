@@ -300,3 +300,17 @@ References
 
 Accessed: 2 December 2026.
 
+4.1 Strengths
+1. Established Brand Portfolio: Mars owns established brands such as PEDIGREE, WHISKAS and ROYAL CANIN, serving different pet food categories and consumer needs. This helps the company reach diverse customer segments, maintain repeat purchases and strengthen its retail presence.
+2. Integrated Petcare Operations: Mars operates across pet nutrition, veterinary healthcare and diagnostics. This creates opportunities to connect pet-health insights with product development, strengthen customer relationships and expand its services beyond pet food.
+4.2 Weaknesses
+1. Complex Supply Chain Management: Managing multiple brands, product categories and markets increases the complexity of demand forecasting, procurement and production planning. Inaccurate forecasts can result in excess inventory, product shortages and higher operating costs.
+2. Dependence on Raw Materials: Pet food manufacturing requires a consistent supply of agricultural and other ingredients. Variations in availability, quality and prices can increase procurement costs, disrupt production schedules and affect product availability.
+4.3 Opportunities
+1. Growing Demand for Specialized Nutrition: Increasing demand for breed-specific, age-specific and therapeutic pet food creates opportunities for ROYAL CANIN and other specialized product lines. This can help Mars expand into higher-value product categories and increase revenue.
+2. Digitalization and Supply Chain Innovation: Using AI, predictive analytics and automated planning can improve demand forecasting, inventory allocation and production efficiency. This can reduce operational costs, minimize stockouts and improve order fulfilment.
+4.4 Threats
+1. Intense Market Competition: Competitors such as Nestlé Purina and Hill's Pet Nutrition continuously compete through pricing, product innovation and brand positioning. This can put pressure on Mars' market share, pricing flexibility and profit margins.
+2. Supply Chain and Climate Risks: Extreme weather, agricultural disruptions and transportation delays can affect the availability of essential ingredients. This may interrupt manufacturing, increase costs and delay deliveries to distributors and retailers.
+
+
