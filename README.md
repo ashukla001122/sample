@@ -328,4 +328,4 @@ Accessed: 2 December 2026.
 1. Rapid Expansion of Domestic Competitors: In India, Drools and its associated brands are expanding their presence across value and premium pet-food segments. This creates pressure on Mars to invest more in product innovation, distribution and marketing to protect its market share. [1]
 2. Climate-Related Raw Material Disruptions: Mars identifies changing precipitation and weather patterns as risks to the cost and availability of agricultural raw materials. This can increase procurement expenses, disrupt manufacturing schedules and affect the timely fulfilment of customer orders. [3]
 
-
+How can Mars Incorporated achieve long-term sustainability by reducing its environmental footprint, minimising greenhouse gas emissions across its value chain, and adopting sustainable practices while maintaining operational efficiency and business growth?
