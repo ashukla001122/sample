@@ -1,122 +1,6 @@
-Introduction
-
-Mars Petcare’s supply chain supports the delivery of pet nutrition, care, and health products to pets and pet owners worldwide. With a presence in more than 130 countries and approximately 100,000 Petcare Associates, its global operations encompass nutrition, veterinary health, diagnostics, science, innovation, and technology. [1] Coordinating these activities is essential to supporting product availability, quality, and the company’s purpose of creating A BETTER WORLD FOR PETS. [1]
-
-References
-
-[1] Mars, Incorporated. “Petcare | Mars Global.” https://www.mars.com/our-brands/petcare
-
-Accessed: 25 November 2026.
 
 
-
-
-
-2.1 Company Profile
-
-Mars, Incorporated is a family-owned global business that has developed over more than a century. Founded in 1911 by Frank C. Mars, the company began with the production and sale of butter cream candy from his kitchen in Tacoma, Washington, USA. Over the years, Mars has evolved into a diversified business with a portfolio of confectionery, food, and pet care products and services, operating across international markets. Headquartered in McLean, Virginia, USA, Mars describes itself as family-owned, future-facing, and purpose-driven, with its business guided by its Purpose and Five Principles: Quality, Responsibility, Mutuality, Efficiency, and Freedom. [2][3]
-
-
-
-
-
-Mars, Incorporated has evolved from a confectionery business founded in 1911 into a global company with a diversified portfolio of products and services. Its expansion into Petcare, investments in pet nutrition research, and strategic acquisitions have played a significant role in shaping the development of Mars Petcare. [3]
-
-
-1. 1911 — Foundation of Mars
-Frank C. Mars began making and selling butter cream candy from his kitchen in Tacoma, Washington, USA.
-2. 1935 — Entry into Petcare
-Mars entered the Petcare business through the acquisition of Chappel Brothers, Ltd., maker of CHAPPIE dog food.
-3. 1965 — Pet Nutrition Research
-The Waltham Centre for Pet Nutrition was established in the UK.
-4. 1968 — Expansion into the US Petcare Market
-Mars acquired Kal Kan Foods, expanding its presence in the US pet food market.
-5. 2002 — Royal Canin Acquisition
-Royal Canin became part of Mars Petcare, strengthening its specialized pet nutrition portfolio.
-6. 2015 — Mars Petcare Expansion
-Mars further expanded its Petcare business, strengthening its position across pet nutrition and veterinary healthcare.
-
-
-
-
-
-Descriptions below the timeline
-1911 — Foundation
-Frank C. Mars began making and selling butter cream candy from his kitchen in Tacoma, Washington.
-1935 — Entry into Petcare
-Mars entered the Petcare business through the acquisition of Chappel Brothers, Ltd., maker of CHAPPIE dog food.
-1965 — Waltham
-The Waltham Centre for Pet Nutrition was established, supporting the company's focus on pet nutrition research.
-1968 — Kal Kan
-Mars acquired Kal Kan Foods, expanding its presence in the US pet food market.
-2002 — Royal Canin
-Royal Canin joined Mars Petcare, strengthening its presence in specialized pet nutrition.
-2015 — Expansion
-Mars expanded its Petcare business further, broadening its presence in pet nutrition and veterinary healthcare.
-
-
-
-1911 — Foundation
-Frank C. Mars began making and selling butter cream candy from his kitchen in Tacoma, Washington.
-1935 — Entry into Petcare
-Mars entered the Petcare business through the acquisition of Chappel Brothers, Ltd., maker of CHAPPIE dog food.
-1965 — Waltham
-The Waltham Centre for Pet Nutrition was established, supporting the company's focus on pet nutrition research.
-1968 — Kal Kan
-Mars acquired Kal Kan Foods, expanding its presence in the US pet food market.
-2002 — Royal Canin
-Royal Canin joined Mars Petcare, strengthening its presence in specialized pet nutrition.
-2015 — Expansion
-Mars expanded its Petcare business further, broadening its presence in pet nutrition and veterinary healthcare.
-Source: Mars, Incorporated
-
-
-
-Descriptions below the timeline
-Foundation of Mars: Frank C. Mars began making and selling butter cream candy from his kitchen in Tacoma, Washington.
-Entry into Petcare: Mars entered the Petcare business when Forrest E. Mars, Sr. acquired Chappel Brothers, Ltd., maker of CHAPPIE canned dog food.
-Waltham: The Waltham Centre for Pet Nutrition was established in the UK to research the dietary needs and preferences of pets.
-Australia Manufacturing: Pet food manufacturing began in Wodonga, Australia, marking an expansion of Mars' production operations.
-Kal Kan: Mars acquired Kal Kan Foods in Los Angeles, California, expanding its presence in the US pet food market.
-Royal Canin: Mars expanded its Petcare portfolio through the acquisition of Royal Canin, a French pet food company.
-
-
-
-
-
-
-
-Mars, Incorporated's business philosophy is guided by its Five Principles: Quality, Responsibility, Mutuality, Efficiency, and Freedom. These principles form the foundation of how the company operates and guide its Associates in decision-making across different geographies, cultures, and generations. Mars states that the principles influence how it conducts business and builds relationships with consumers, clients, suppliers, Associates, and other stakeholders. [4]
-
-
-
-Mars Petcare operates across pet nutrition and therapeutic health products, veterinary healthcare, and science, diagnostics, innovation, and technology. These businesses combine nutritional products, medical care, research, and technological capabilities to support pets' health and wellbeing. [1]
-
-
-
-
-cial description. [1]
-2.2 Veterinary Healthcare
-Mars Veterinary Health provides veterinary services through a network of healthcare businesses and clinics. Its services cover preventive care, general practice, specialty treatment and emergency care, supported by veterinary professionals and healthcare expertise. [1]
-70,000
-Associates
-~3,000
-Veterinary clinics
-35M+
-Pets cared for annually
-Mars Veterinary Health reports that its network provides care for more than 35 million pets annually through approximately 3,000 veterinary clinics worldwide. Its workforce includes professionals delivering preventive, general, specialty and emergency services
-
-
-
-
-
-
-
-
-
-
-
-Mars Petcare uses scientific research, diagnostics, data and technology to improve understanding of pet health and develop new approaches to veterinary care. The Waltham Petcare Science Institute has been advancing research into pet nutrition and health for more than 60 years. [1]
+stics, data and technology to improve understanding of pet health and develop new approaches to veterinary care. The Waltham Petcare Science Institute has been advancing research into pet nutrition and health for more than 60 years. [1]
 Its science and diagnostics capabilities include:
 [1]
 
@@ -335,5 +219,8 @@ How can Mars Incorporated achieve long-term sustainability by reducing its envir
 How can Mars Incorporated achieve long-term sustainability by reducing greenhouse gas emissions across its supply chain operations over the next 10 years without compromising operational efficiency and business growth?
 
 How can Mars Incorporated reduce greenhouse gas emissions across its supply chain operations over the next 10 years without compromising operational efficiency and business growth?
+
+1. How can Mars Incorporated achieve long-term sustainability by reducing greenhouse gas emissions across its supply chain operations over the next 10 years while maintaining operational efficiency and business growth?
+2. How can Mars Incorporated reduce greenhouse gas emissions across its supply chain operations over the next 10 years while maintaining operational efficiency and business growth?
 
 
