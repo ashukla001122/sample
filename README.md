@@ -329,3 +329,11 @@ Accessed: 2 December 2026.
 2. Climate-Related Raw Material Disruptions: Mars identifies changing precipitation and weather patterns as risks to the cost and availability of agricultural raw materials. This can increase procurement expenses, disrupt manufacturing schedules and affect the timely fulfilment of customer orders. [3]
 
 How can Mars Incorporated achieve long-term sustainability by reducing its environmental footprint, minimising greenhouse gas emissions across its value chain, and adopting sustainable practices while maintaining operational efficiency and business growth?
+
+
+
+How can Mars Incorporated achieve long-term sustainability by reducing greenhouse gas emissions across its supply chain operations over the next 10 years without compromising operational efficiency and business growth?
+
+How can Mars Incorporated reduce greenhouse gas emissions across its supply chain operations over the next 10 years without compromising operational efficiency and business growth?
+
+
