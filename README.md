@@ -27,3 +27,4 @@ Establish a data-driven framework to balance emissions reduction, operational co
 Limited availability of primary supplier emissions data and reliance on estimates create challenges in improving the accuracy and granularity of Scope 3 emissions measurement.
 
 
+Evaluating how carbon intensity can be integrated alongside cost, service and productivity metrics in procurement, manufacturing, packaging and logistics decisions.
