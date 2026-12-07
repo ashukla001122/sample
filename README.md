@@ -23,3 +23,7 @@ Business and operational teams should incorporate carbon intensity alongside pro
 
 Establish a data-driven framework to balance emissions reduction, operational costs and supply chain efficiency.
 
+
+Limited availability of primary supplier emissions data and reliance on estimates create challenges in improving the accuracy and granularity of Scope 3 emissions measurement.
+
+
