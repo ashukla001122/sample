@@ -13,3 +13,8 @@ Internal teams, suppliers and logistics partners collaborate to integrate emissi
 Mars aims to establish a low-carbon and resource-efficient supply chain by integrating sustainable practices across sourcing, manufacturing, packaging and logistics.
 6. Goals
 Achieve 50% full-value-chain emissions reduction by 2030 and Net Zero by 2050, against the 2015 baseline, while maintaining operational efficiency and business growth.
+
+
+
+
+Business and operational teams should incorporate carbon intensity alongside production costs, productivity and operational performance when making supply chain decisions.
