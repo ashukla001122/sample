@@ -37,3 +37,5 @@ Assessing the scalability and emissions reduction impact of climate-smart agricu
 
 Evaluating packaging material selection, product dimensions and pallet utilization to identify opportunities for reducing material consumption, transportation emissions and logistics costs.
 
+Evaluating renewable energy and operational efficiency investments based on emissions reduction potential, implementation costs and impact on manufacturing and logistics performance.
+
