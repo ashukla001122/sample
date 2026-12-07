@@ -32,3 +32,8 @@ Evaluating how carbon intensity can be integrated alongside cost, service and pr
 
 
 Assessing the scalability and emissions reduction impact of climate-smart agriculture and sustainable sourcing practices across agricultural suppliers and farming partners.
+
+
+
+Evaluating packaging material selection, product dimensions and pallet utilization to identify opportunities for reducing material consumption, transportation emissions and logistics costs.
+
