@@ -28,3 +28,7 @@ Limited availability of primary supplier emissions data and reliance on estimate
 
 
 Evaluating how carbon intensity can be integrated alongside cost, service and productivity metrics in procurement, manufacturing, packaging and logistics decisions.
+
+
+
+Assessing the scalability and emissions reduction impact of climate-smart agriculture and sustainable sourcing practices across agricultural suppliers and farming partners.
