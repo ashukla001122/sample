@@ -8,3 +8,8 @@ Mars is implementing renewable energy adoption, climate-smart agriculture, susta
 B. Desired Future State
 4. Stakeholders and Roles & Responsibilities
 Internal teams, suppliers and logistics partners collaborate to integrate emissions reduction into supply chain operations and ensure accountability for sustainability performance.
+
+5. Future Scenario
+Mars aims to establish a low-carbon and resource-efficient supply chain by integrating sustainable practices across sourcing, manufacturing, packaging and logistics.
+6. Goals
+Achieve 50% full-value-chain emissions reduction by 2030 and Net Zero by 2050, against the 2015 baseline, while maintaining operational efficiency and business growth.
