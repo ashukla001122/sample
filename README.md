@@ -18,3 +18,8 @@ Achieve 50% full-value-chain emissions reduction by 2030 and Net Zero by 2050, a
 
 
 Business and operational teams should incorporate carbon intensity alongside production costs, productivity and operational performance when making supply chain decisions.
+
+
+
+Establish a data-driven framework to balance emissions reduction, operational costs and supply chain efficiency.
+
