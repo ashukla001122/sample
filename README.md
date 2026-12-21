@@ -386,3 +386,251 @@ class, __init__, self, inheritance, encapsulation, overriding, polymorphism
  
 
 Assessment note: Run the import cell first and ensure the DataFrame is named df. If your actual CSV uses different column spellings (for example, employee.id instead of employee_id), replace the names consistently in the code.
+
+
+
+
+
+
+
+
+
+
+
+
+
+PROBABILITY & STATISTICS  |  INTERMEDIATE ASSESSMENT
+Probability & Statistics
+Formula Handbook
+
+Intermediate Assessment • Sessions 1–6
+How to use this handbook: Use the formula that matches the variable type and the wording of the question. Check assumptions and units before calculating.
+Session 1 — Probability Foundations & Distributions
+1. Basic probability
+Classical probability: P(A) = favourable outcomes / total equally likely outcomes
+Complement rule: P(Aᶜ) = 1 − P(A)
+Addition rule: P(A ∪ B) = P(A) + P(B) − P(A ∩ B)
+Mutually exclusive events: P(A ∪ B) = P(A) + P(B), when P(A ∩ B) = 0
+Multiplication rule: P(A ∩ B) = P(A)P(B | A)
+Independent events: P(A ∩ B) = P(A)P(B)
+Conditional probability: P(A | B) = P(A ∩ B) / P(B), provided P(B) > 0
+2. Discrete random variables and PMF
+PMF: p(x) = P(X = x)
+PMF validity: 0 ≤ p(x) ≤ 1 for every x, and Σₓ p(x) = 1
+Expected value / mean: E(X) = μ = Σₓ x p(x)
+Second moment: E(X²) = Σₓ x² p(x)
+Variance: Var(X) = σ² = E(X²) − [E(X)]²
+Standard deviation: σ = √Var(X)
+Linear transformation: E(aX + b) = aE(X) + b;  Var(aX + b) = a²Var(X)
+3. Continuous random variables and PDF
+PDF validity: f(x) ≥ 0 for all x, and ∫₋∞⁺∞ f(x) dx = 1
+Interval probability: P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx
+Lower-tail probability: P(X ≤ a) = ∫₋∞ᵃ f(x) dx
+Upper-tail probability: P(X > a) = ∫ₐ⁺∞ f(x) dx
+Exact point probability: P(X = a) = 0 for a continuous random variable
+CDF: F(x) = P(X ≤ x) = ∫₋∞ˣ f(t) dt
+PDF from CDF: f(x) = F′(x), where the derivative exists
+4. Common distributions
+Bernoulli distribution
+PMF: P(X = x) = pˣ(1 − p)¹⁻ˣ,  x ∈ {0, 1}
+Mean: E(X) = p
+Variance: Var(X) = p(1 − p)
+Binomial distribution
+PMF: P(X = x) = C(n, x) pˣ(1 − p)ⁿ⁻ˣ,  x = 0, 1, …, n
+Combination: C(n, x) = n! / [x!(n − x)!]
+Mean: E(X) = np
+Variance: Var(X) = np(1 − p)
+Standard deviation: σ = √[np(1 − p)]
+Poisson distribution
+PMF: P(X = x) = e⁻λ λˣ / x!,  x = 0, 1, 2, …
+Mean and variance: E(X) = λ;  Var(X) = λ
+Standard deviation: σ = √λ
+Zero events: P(X = 0) = e⁻λ
+Continuous uniform distribution
+PDF: f(x) = 1 / (b − a), for a ≤ x ≤ b; otherwise 0
+Interval probability: P(c ≤ X ≤ d) = (d − c) / (b − a), for a ≤ c ≤ d ≤ b
+Mean: E(X) = (a + b) / 2
+Variance: Var(X) = (b − a)² / 12
+Standard deviation: σ = (b − a) / √12
+Session 2 — Normal Distribution, Skewness & Z-score
+5. Normal distribution
+Notation: X ~ N(μ, σ²), where μ is the mean and σ² is the variance
+Standardisation: Z = (X − μ) / σ
+Convert Z back to X: X = μ + Zσ
+Find mean: μ = X − Zσ
+Find standard deviation: σ = (X − μ) / Z, when Z ≠ 0
+Standard normal distribution: Z ~ N(0, 1)
+Empirical rule
+Approximate proportion
+Central interval
+Within 1 SD
+68%
+μ − σ to μ + σ
+Within 2 SD
+95%
+μ − 2σ to μ + 2σ
+Within 3 SD
+99.7%
+μ − 3σ to μ + 3σ
+ 
+• Approximate upper-tail areas: above +1σ = 16%; above +2σ = 2.5%; above +3σ = 0.15%.
+• By symmetry, the corresponding lower-tail areas below −1σ, −2σ and −3σ are approximately 16%, 2.5% and 0.15%.
+Normal density: f(x) = [1 / (σ√(2π))] exp{−(x − μ)² / (2σ²)}
+6. Skewness
+Shape
+Typical relationship
+Interpretation
+Positive / right-skewed
+Mean > Median (often Median > Mode)
+Long tail to the right; high values pull the mean upward.
+Negative / left-skewed
+Mean < Median (often Median < Mode)
+Long tail to the left; low values pull the mean downward.
+Symmetric
+Mean = Median; for a normal curve, Mode also equals them
+The two sides are mirror images.
+ 
+Pearson's second coefficient of skewness: Sk = 3(Mean − Median) / Standard deviation
+• The mean–median comparison suggests the direction of skewness; it does not, by itself, prove the exact distribution shape.
+Session 3 — Central Limit Theorem & Standard Error
+7. Sampling distribution of the sample mean
+Mean of sample-mean distribution: μₓ̄ = μ
+Standard error (population SD known): SE(x̄) = σ / √n
+Estimated standard error (population SD unknown): SE(x̄) = s / √n
+Rearrange to find population SD: σ = SE × √n
+Rearrange to find sample size: n = (σ / SE)²
+• As n increases, standard error decreases in proportion to 1/√n.
+• If n is multiplied by 4, SE is divided by 2; if n is multiplied by 9, SE is divided by 3.
+• CLT: under suitable conditions, the sampling distribution of the sample mean becomes approximately normal as sample size increases. The population itself does not have to be normal for this approximation to apply, provided conditions are met.
+Session 4 — Confidence Interval & Margin of Error
+8. Confidence intervals for a population mean
+General form: Confidence interval = point estimate ± margin of error
+Mean, population SD known (Z interval): x̄ ± z* (σ / √n)
+Mean, population SD unknown (t interval): x̄ ± t* (s / √n)
+Degrees of freedom for one-sample t interval: df = n − 1
+9. Margin of error and sample size
+Margin of error, Z interval: MOE = z* (σ / √n)
+Margin of error, t interval: MOE = t* (s / √n)
+Required sample size for a target MOE (known σ): n = (z*σ / MOE)²; round up to the next whole number
+Two-sided confidence level
+Critical Z value (z*)
+90%
+1.645
+95%
+1.960
+99%
+2.576
+ 
+• For the same confidence level and population SD, MOE is proportional to 1/√n.
+• If sample size is multiplied by 4, the margin of error is halved; if sample size is multiplied by 16, it is quartered.
+• A 95% confidence level describes the long-run success rate of the interval method, not a 95% probability that a fixed population mean lies in one already-computed interval.
+Session 5 — Hypothesis Testing
+10. Hypotheses and test direction
+Test
+Alternative hypothesis
+Right-tailed
+H₁: μ > μ₀
+Left-tailed
+H₁: μ < μ₀
+Two-tailed
+H₁: μ ≠ μ₀
+ 
+Typical null hypothesis: H₀: μ = μ₀ (the equality is placed in the null hypothesis)
+11. Test statistics
+One-sample Z statistic for a mean: z = (x̄ − μ₀) / (σ / √n)
+One-sample t statistic for a mean: t = (x̄ − μ₀) / (s / √n)
+One-sample t degrees of freedom: df = n − 1
+• Use a Z test for a population mean when population SD σ is known, subject to the test assumptions.
+• Use a one-sample t test when population SD is unknown and sample SD s is used; for small samples, check the population-normality assumption and other conditions.
+12. P-value and decision rule
+Reject the null hypothesis: Reject H₀ when p-value < α
+Do not reject the null hypothesis: Fail to reject H₀ when p-value ≥ α
+• A p-value is calculated assuming H₀ is true. It is the probability of a result at least as extreme as the observed result, in the direction(s) of H₁.
+• A small p-value is evidence against H₀; it does not prove H₀ false, prove a claim is true, or measure the probability that H₀ is true.
+Session 6 — Statistical Significance, Interpretation & Business Cases
+13. Significance and decision errors
+Statistical significance: A result is statistically significant at level α when p-value < α
+Type I error probability: P(Type I error) = α
+Type II error probability: P(Type II error) = β
+Statistical power: Power = 1 − β
+Term
+Meaning
+Type I error
+Rejecting H₀ when H₀ is actually true (false positive).
+Type II error
+Failing to reject H₀ when H₀ is actually false (false negative).
+Power
+Probability of correctly rejecting a false H₀.
+ 
+14. Interpretation reminders
+• Statistical significance does not automatically mean the effect is large or commercially important.
+• Practical significance asks whether the size of the effect matters in the real-world context.
+• Write conclusions in context: state the decision, refer to the evidence, and avoid saying that a hypothesis has been proved.
+Quick formula-selection guide
+Question clue
+Use
+Countable outcomes; probability at each value
+PMF
+Continuous measurement; probability over an interval
+PDF and integration
+Exactly x successes in n independent trials
+Binomial
+Number of events in a fixed interval at average rate λ
+Poisson
+Equal density over [a, b]
+Continuous uniform
+Distance of one observation from its mean in SD units
+Z-score
+Sample mean precision / effect of sample size
+Standard error
+Estimate a mean with a range
+Confidence interval
+Test a mean; population SD known
+One-sample Z test
+Test a mean; population SD unknown
+One-sample t test
+Compare p-value with α
+Hypothesis-test decision
+ 
+Symbols and notation
+Symbol
+Meaning
+X
+Random variable
+x
+A particular observed value
+μ
+Population mean
+x̄
+Sample mean
+σ
+Population standard deviation
+σ²
+Population variance
+s
+Sample standard deviation
+n
+Sample size / number of trials
+p
+Success probability
+q = 1 − p
+Failure probability
+λ
+Poisson average event rate
+e
+Euler's number, approximately 2.71828
+α
+Significance level / Type I error probability
+β
+Type II error probability
+z*
+Critical standard-normal value
+t*
+Critical t value
+df
+Degrees of freedom
+MOE
+Margin of error
+ 
+Assessment reminder: Show the formula, substitute the given values, calculate carefully, and finish with a one-sentence interpretation in the context of the question.
+Formula Handbook  •  Six-session syllabus
